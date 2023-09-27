@@ -292,7 +292,7 @@ deletes a directory and everything in it.
 
 Warning:
 
-   On Unix, it is not possible to undelete files!
+   On Unix, it is not possible to un-delete files!
 
    This makes removing files with the ``*`` symbol **very** dangerous,
    because you could wipe out everything
