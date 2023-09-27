@@ -313,7 +313,7 @@ so running a python script can be done simply by invoking the python interpreter
 followed by the name of the script:
 
 ```bash
-python file.py
+python3 file.py
 ```
 The solution to the **final character** will be printed to the console.
 
