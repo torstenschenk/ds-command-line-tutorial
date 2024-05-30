@@ -318,34 +318,6 @@ python3 file.py
 The solution to the **final character** will be printed to the console.
 
 
-Set Up Your Working Environment
--------------------------------
->Opening up a terminal and setting up your working directory is usually the first thing you'll do every day to get things started!<br>Here's how you can already get a head start in organizing yourself well for this week. 
-
-
-### Step 1: Open a Command Line Terminal
-
--  on MacOS and Linux, open a standard terminal
--  on Windows, use the Git bash
-
-
-### Step 2: Create a Folder for your Spiced Work
-
-This may seem trivial, but it's important to always stay organized! Keep the files and folders in your computer 
-neat and organized. If you haven't already, create a new folder that will contain your work during the bootcamp.
-
-For example:
-
-```bash
-mkdir spiced_work
-```
-
-
-If you can already do this, then you're in a good place 🎉🎉! 
-
-For the rest of the steps in setting up a good working environment, however, 
-you're going to need knowledge of git.
-
 
 ---
 <br>
