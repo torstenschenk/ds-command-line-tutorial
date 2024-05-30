@@ -61,7 +61,7 @@ All characters are hidden in the exercises below.
 All exercises can be solved using a **Unix-like terminal** (including MacOS terminal)
 as well as **Git Bash** for Windows.
 
--  download the <a href=https://github.com/neuefische/bash_tutorial/archive/main.zip>Bash Tutorial</a>
+-  download the [Bash Tutorial](https://github.com/neuefische/ds-command-line-tutorial/archive/refs/heads/main.zip).
 -  unzip the file
 -  open a terminal and navigate to an appropriate workspace / directory.
 -  navigate into the *bash_tutorial* directory.
