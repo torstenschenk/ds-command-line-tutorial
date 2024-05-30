@@ -214,7 +214,7 @@ found so far), you will need to save and exit the program. You'll notice options
 at the bottom of the screen referencing the keyboard shortcuts needed for
 interacting the the program. (Note that the ``^`` symbol means the *control key*).
 
-The **sixth character** is the letter following the control key for
+The **sixth character** is the letter next to the control key for
 saving, or "writing out" a file in *nano*.
 <br>
 
